@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://b5mvmnmfibl3u"]
+
+[ext_resource type="Texture2D" uid="uid://db5kr6myn4jmj" path="res://demo assets/assets/sprites/platforms.png" id="1_q3flj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4kii6"]
+size = Vector2(32, 9)
+
+[node name="Platform" type="AnimatableBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_q3flj")
+region_enabled = true
+region_rect = Rect2(16, 0, 32.2086, 9.17084)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_4kii6")
+one_way_collision = true
