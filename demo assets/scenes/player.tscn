@@ -1,4 +1,4 @@
-[gd_scene load_steps=32 format=3 uid="uid://bsohaqffod3hc"]
+[gd_scene load_steps=33 format=3 uid="uid://bsohaqffod3hc"]
 
 [ext_resource type="Texture2D" uid="uid://bbuiks05tqrt8" path="res://demo assets/assets/sprites/knight.png" id="1_4flbx"]
 [ext_resource type="Script" uid="uid://bhd6h7oyi4f7t" path="res://demo assets/scripts/player.gd" id="1_5twlt"]
@@ -207,10 +207,69 @@ animations = [{
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_1jxqw"]
 radius = 4.0
-height = 14.0
+height = 16.0
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_5twlt"]
 radius = 13.0
+
+[sub_resource type="GDScript" id="GDScript_5twlt"]
+script/source = "extends Node2D
+
+@export var rest_length = 0.2
+@export var stiffness = 35.0
+@export var damping = 5.0
+
+@onready var player := get_parent()
+@onready var ray := $RayCast2D
+@onready var rope := $Line2D
+
+var launched = false
+var target: Vector2
+
+func _process(delta: float) -> void:
+	ray.look_at(get_global_mouse_position())
+	
+	if Input.is_action_just_pressed(\"grapple\"):
+		launch()
+	if Input.is_action_just_released(\"grapple\"):
+		retract()
+
+	if launched:
+		handle_grapple(delta)
+
+func launch():
+	if ray.is_colliding():
+		launched = true
+		target = ray.get_collision_point()
+		rope.show()
+
+func retract():
+	launched = false
+	rope.hide()
+func handle_grapple(delta):
+	var target_dir = player.global_position.direction_to(target)
+	var target_dist = player.global_position.distance_to(target)
+	
+	var displacement = target_dist - rest_length
+	
+	var force = Vector2.ZERO
+	
+	if displacement > 0:
+		var spring_force_magnitude = stiffness * displacement
+		var spring_force = target_dir * spring_force_magnitude
+		
+		var vel_dot = player.velocity.dot(target_dir)
+		var damping = -damping * vel_dot * target_dir
+		
+		force = spring_force + damping
+		
+	player.velocity += force * delta
+	update_rope()
+func update_rope():
+	rope.set_point_position(1, to_local(target))
+	
+	
+"
 
 [node name="Player" type="CharacterBody2D"]
 z_index = 5
@@ -225,7 +284,7 @@ animation = &"death"
 autoplay = "idle"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-position = Vector2(0, -7)
+position = Vector2(0, -8)
 shape = SubResource("CapsuleShape2D_1jxqw")
 
 [node name="Area2D" type="Area2D" parent="."]
@@ -234,5 +293,17 @@ shape = SubResource("CapsuleShape2D_1jxqw")
 visible = false
 position = Vector2(0, -10)
 shape = SubResource("CircleShape2D_5twlt")
+
+[node name="GrapplerController" type="Node2D" parent="."]
+position = Vector2(0, -8)
+script = SubResource("GDScript_5twlt")
+
+[node name="RayCast2D" type="RayCast2D" parent="GrapplerController"]
+target_position = Vector2(112, 0)
+
+[node name="Line2D" type="Line2D" parent="GrapplerController"]
+points = PackedVector2Array(0, 0, 0, 0)
+width = 1.0
+default_color = Color(0.312156, 0.182624, 2.40654e-08, 1)
 
 [connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]

@@ -3,6 +3,7 @@
 extends CharacterBody2D
 @onready var sprite := get_node("AnimatedSprite2D")
 
+@onready var gc := $GrapplerController
 
 @export var walk_speed = 125.0
 @export var run_speed = 250.0
@@ -47,9 +48,9 @@ func _physics_process(delta):
 		velocity.x = move_toward(velocity.x, 0, walk_speed * decceleration)
 	
 	# Handle jump.
-	if Input.is_action_just_pressed("jump") and (is_on_floor() or is_on_wall()):
+	if Input.is_action_just_pressed("jump") and (is_on_floor() or is_on_wall() or gc.launched):
 		velocity.y = jump_force
-
+		gc.retract()
 	if Input.is_action_just_released("jump") and velocity.y < 0:
 		velocity.y *= deccelerate_on_jump_release
 

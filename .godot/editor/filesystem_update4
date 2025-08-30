@@ -4,3 +4,7 @@ res://demo assets/scenes/coin.tscn
 res://demo assets/scenes/platform.tscn
 res://demo assets/scenes/killzone.tscn
 res://demo assets/scenes/slime.tscn
+res://demo assets/scripts/grappler_controller.gd
+res://demo assets/scripts/player.gd
+res://demo assets/scripts/coin.gd
+res://demo assets/scripts/slime.gd

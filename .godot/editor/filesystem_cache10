@@ -1,6 +1,6 @@
 ea4bc82a6ad023ab7ee23ee620429895
-::res://::1756504437
-export_presets.cfg::TextFile::-1::1756427209::0::1::::<><><>0<>0<><>::
+::res://::1756569915
+export_presets.cfg::TextFile/TextFile::-1::1756427209::0::1::::<><><>0<>0<><>::
 icon.svg::CompressedTexture2D/CompressedTexture2D::7334294056995665000::1756148295::1756148304::1::::<><><>0<>0<>3d307ba1d9d79d8f60ed3590cb783b25<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
 ::res://addons/::1756159797
 ::res://addons/godot_super-wakatime/::1756159798
@@ -34,15 +34,15 @@ platforms.png::CompressedTexture2D/CompressedTexture2D::7292021403633657341::175
 slime_green.png::CompressedTexture2D/CompressedTexture2D::9074621608567293731::1756149595::1756149595::1::::<><><>0<>0<>4dbea51e705cbf04e0cf413629683f9a<>res://.godot/imported/slime_green.png-73fbc60738437e95b5805a7c721a8577.ctex::
 slime_purple.png::CompressedTexture2D/CompressedTexture2D::518530796878929078::1756149595::1756149595::1::::<><><>0<>0<>7acb9f7889a67741ca6d62e347b5a98d<>res://.godot/imported/slime_purple.png-97b08a62aa6d1cf47b6634cff33e6832.ctex::
 world_tileset.png::CompressedTexture2D/CompressedTexture2D::5314716811417931765::1756149595::1756149595::1::::<><><>0<>0<>cdef31acd0398a777947959c466532da<>res://.godot/imported/world_tileset.png-d604b92f9b6cc5c6d67f02222411e8cc.ctex::
-::res://demo assets/scenes/::1756424493
-coin.tscn::PackedScene::2450671528847804151::1756424493::0::1::::<><><>0<>0<><>::uid://b40jysnqn3hn1::::res://demo assets/scripts/coin.gd<>uid://c36qr0paqgnlk::::res://demo assets/assets/sprites/coin.png
-game.tscn::PackedScene::2141796007732097421::1756424493::0::1::::<><><>0<>0<><>::uid://bsohaqffod3hc::::res://demo assets/scenes/player.tscn<>uid://chyquypvoj11r::::res://demo assets/assets/sprites/world_tileset.png<>uid://b5mvmnmfibl3u::::res://demo assets/scenes/platform.tscn<>uid://ba6eg4sxl0u3x::::res://demo assets/scenes/coin.tscn<>uid://n3we4p6fdl2p::::res://demo assets/assets/fonts/PixelOperator8.ttf<>uid://cauvrp7q8qpcn::::res://demo assets/scenes/killzone.tscn<>uid://c6c673wsb1gku::::res://demo assets/scenes/slime.tscn
-killzone.tscn::PackedScene::4815435175867582237::1756424493::0::1::::<><><>0<>0<><>::uid://cro7mhicr6en2::::res://demo assets/scripts/killzone.gd
-platform.tscn::PackedScene::4518155713836870048::1756424493::0::1::::<><><>0<>0<><>::uid://db5kr6myn4jmj::::res://demo assets/assets/sprites/platforms.png
-player.tscn::PackedScene::3679147025027546808::1756424493::0::1::::<><><>0<>0<><>::uid://bbuiks05tqrt8::::res://demo assets/assets/sprites/knight.png<>uid://bhd6h7oyi4f7t::::res://demo assets/scripts/player.gd
-slime.tscn::PackedScene::6954765153313746976::1756424493::0::1::::<><><>0<>0<><>::uid://dro6mrvyua542::::res://demo assets/scripts/slime.gd<>uid://d2j2xsbj18dap::::res://demo assets/assets/sprites/slime_green.png<>uid://cauvrp7q8qpcn::::res://demo assets/scenes/killzone.tscn
+::res://demo assets/scenes/::1756507262
+coin.tscn::PackedScene::2450671528847804151::1756507262::0::1::::<><><>0<>0<><>::uid://b40jysnqn3hn1::::res://demo assets/scripts/coin.gd<>uid://c36qr0paqgnlk::::res://demo assets/assets/sprites/coin.png
+game.tscn::PackedScene::2141796007732097421::1756507262::0::1::::<><><>0<>0<><>::uid://bsohaqffod3hc::::res://demo assets/scenes/player.tscn<>uid://chyquypvoj11r::::res://demo assets/assets/sprites/world_tileset.png<>uid://b5mvmnmfibl3u::::res://demo assets/scenes/platform.tscn<>uid://ba6eg4sxl0u3x::::res://demo assets/scenes/coin.tscn<>uid://n3we4p6fdl2p::::res://demo assets/assets/fonts/PixelOperator8.ttf<>uid://cauvrp7q8qpcn::::res://demo assets/scenes/killzone.tscn<>uid://c6c673wsb1gku::::res://demo assets/scenes/slime.tscn
+killzone.tscn::PackedScene::4815435175867582237::1756507262::0::1::::<><><>0<>0<><>::uid://cro7mhicr6en2::::res://demo assets/scripts/killzone.gd
+platform.tscn::PackedScene::4518155713836870048::1756507262::0::1::::<><><>0<>0<><>::uid://db5kr6myn4jmj::::res://demo assets/assets/sprites/platforms.png
+player.tscn::PackedScene::3679147025027546808::1756507262::0::1::::<><><>0<>0<><>::uid://bbuiks05tqrt8::::res://demo assets/assets/sprites/knight.png<>uid://bhd6h7oyi4f7t::::res://demo assets/scripts/player.gd
+slime.tscn::PackedScene::6954765153313746976::1756507262::0::1::::<><><>0<>0<><>::uid://dro6mrvyua542::::res://demo assets/scripts/slime.gd<>uid://d2j2xsbj18dap::::res://demo assets/assets/sprites/slime_green.png<>uid://cauvrp7q8qpcn::::res://demo assets/scenes/killzone.tscn
 ::res://demo assets/scripts/::1756407458
 coin.gd::GDScript/GDScript::4474096871284358496::1756251084::0::1::::<>Area2D<><>0<>0<><>::
-killzone.gd::GDScript::5996917751221673517::1756407581::0::1::::<>Area2D<><>0<>0<><>::
-player.gd::GDScript::2885832153231355727::1756406868::0::1::::<>CharacterBody2D<><>0<>0<><>::
+killzone.gd::GDScript/GDScript::5996917751221673517::1756407581::0::1::::<>Area2D<><>0<>0<><>::
+player.gd::GDScript/GDScript::2885832153231355727::1756406868::0::1::::<>CharacterBody2D<><>0<>0<><>::
 slime.gd::GDScript/GDScript::8383278264240367469::1756396932::0::1::::<>Node2D<><>0<>0<><>::
